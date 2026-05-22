@@ -1,0 +1,89 @@
+body {
+    background-color: #ffeb3b; /* Bright yellow background for Diwali */
+    font-family: 'Arial', sans-serif;
+    color: #4a4a4a; /* Dark gray text color */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff9800; /* Orange header */
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    margin: 0;
+    color: #ffffff; /* White text for the title */
+}
+
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    color: #ffffff; /* White links */
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #ff9800; /* Orange footer */
+    padding: 10px;
+    text-align: center;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.button {
+    background-color: #4caf50; /* Green button */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.button:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+.lights {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.light {
+    width: 100px;
+    height: 100px;
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(255, 255, 0, 0.8);
+}
+
+.light1 {
+    background-color: #ff5722; /* Diwali light color */
+}
+
+.light2 {
+    background-color: #3f51b5; /* Diwali light color */
+}
+
+.light3 {
+    background-color: #9c27b0; /* Diwali light color */
+}
